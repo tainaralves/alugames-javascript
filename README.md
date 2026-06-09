@@ -2,7 +2,7 @@
 
 Projeto desenvolvido durante os estudos de JavaScript na Alura.
 
-
+🔗 **Acesse a aplicação:** https://alugames-javascript.vercel.app/
 
 ## 📖 Sobre o projeto
 
